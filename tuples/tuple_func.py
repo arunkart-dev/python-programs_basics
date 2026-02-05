@@ -1,0 +1,8 @@
+tuple1 = (1,3,4,5,6,7)
+print(len(tuple1))
+print(max(tuple1))
+print(min(tuple1))
+print(tuple1.index(4))
+print(tuple1.count(3))
+t = tuple("abc")
+print(t)

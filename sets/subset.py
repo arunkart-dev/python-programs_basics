@@ -1,0 +1,6 @@
+a = {1,2,3,4,5,6,7}
+b = {1,2,3,4,5,6,7,8}
+if a.issubset(b):
+    print("A is subset of B")
+else:
+    print("Not a subset")
